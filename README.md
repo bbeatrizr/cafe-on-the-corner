@@ -247,117 +247,12 @@ Body: {
 
 ## 🚀 Como Rodar Localmente
 
-> **👉 Veja [SETUP.md](SETUP.md) para instruções detalhadas passo a passo**
-
 ### Quick Start (30 segundos)
 
 1. Clone o repositório
 2. Abra `index.html` com Live Server (clique direito → Open with Live Server)
 3. Pronto! 🎉
 
-### Opções de Servidor Local
-
-**Opção 1: Live Server (VS Code)** ⭐ Recomendado
-1. Instale a extensão "Live Server"
-2. Clique com botão direito em `index.html`
-3. Selecione "Open with Live Server"
-
-**Opção 2: Python**
-```bash
-python -m http.server 8000
-# Acesse http://localhost:8000
-```
-
-**Opção 3: Node.js**
-```bash
-npx http-server
-# Acesse http://localhost:8080
-```
-
-**Por que precisa de servidor local?**
-- ES6 Modules não funcionam com protocolo `file://`
-- CORS do Airtable bloqueia requisições diretas
-
-### Com ou Sem Airtable?
-
-✅ **Com Airtable:** Seus dados em tempo real
-- Copie `js/config.local.example.js` para `js/config.local.js`
-- Adicione suas credenciais
-
-✅ **Sem Airtable:** Funciona com dados de exemplo
-- Site funciona mesmo sem configurar o Airtable
-- Perfeito para demonstração ou teste
-
----
-
-## 🎓 Entregáveis do Projeto
-
-### ✅ 1. Parte Teórica (1,5 pontos)
-- 📄 **RELATORIO.md** - Relatório completo em Markdown
-- Converta para PDF antes de entregar
-
-### ✅ 2. Parte Prática (3,5 pontos)
-- 🌐 Site funcional (este projeto)
-- 📸 Screenshots incluídos neste README (veja abaixo)
-- 💻 Código fonte completo e documentado
-- 🔌 Integração com Airtable funcionando
-- 📝 README com instruções (este arquivo)
-
-### ✅ 3. Vídeo Pitch (2,0 pontos)
-- 📋 **ROTEIRO-VIDEO.md** - Roteiro completo para gravação
-- 🎬 Vídeo de até 4 minutos (grave seguindo o roteiro)
-- 📤 Upload no YouTube (não listado) ou Google Drive
-
----
-
-## 📸 Screenshots
-
-### Desktop
-![Hero Section](docs/screenshots/hero-desktop.png)
-*Hero section com gradient e chamada para ação*
-
-![Cardápio](docs/screenshots/cardapio-desktop.png)
-*Cardápio dinâmico com filtros funcionais*
-
-### Mobile
-![Mobile Menu](docs/screenshots/mobile-menu.png)
-*Menu hamburger responsivo*
-
-![Mobile Cards](docs/screenshots/mobile-cards.png)
-*Cards de produtos adaptados para mobile*
-
----
-
-## 🔧 Customizações Possíveis
-
-### Cores (Design Tokens)
-Edite `css/styles.css`:
-```css
-:root {
-  --cor-terra:     #SEU-HEX;
-  --cor-caramelo:  #SEU-HEX;
-  --cor-creme:     #SEU-HEX;
-}
-```
-
-### Horários
-Edite `js/config.js`:
-```javascript
-export const HORARIOS = [
-  { dia:'Segunda-feira', abre:'06:00', fecha:'18:00', js:1 },
-  // ...
-];
-```
-
-### Produtos Fallback
-Edite `js/config.js`:
-```javascript
-export const PRODUTOS_FALLBACK = [
-  { nome:'Produto', cat:'salgado', emoji:'🥖', ... },
-];
-```
-
----
 
 ## 📦 Tecnologias Utilizadas
 
@@ -405,34 +300,6 @@ export const PRODUTOS_FALLBACK = [
 
 ---
 
-## 🐛 Troubleshooting
-
-### Erro: CORS
-**Problema:** Não carrega dados do Airtable
-**Solução:** Use servidor local (não abra arquivo diretamente)
-
-### Erro: Módulos não carregam
-**Problema:** "Cannot use import statement outside a module"
-**Solução:** Certifique-se que o script tem `type="module"`:
-```html
-<script type="module" src="js/main.js"></script>
-```
-
-### Filtros não funcionam
-**Problema:** Produtos não filtram por categoria
-**Solução:** Verifique se os valores `data-filtro` batem com as categorias em `config.js`
-
----
-
-## 📞 Contato
-
-**Aluno:** [Seu Nome]
-**E-mail:** [seu.email@exemplo.com]
-**GitHub:** [github.com/seu-usuario]
-**LinkedIn:** [linkedin.com/in/seu-perfil]
-
----
-
 ## 📄 Licença
 
 Este projeto foi desenvolvido para fins acadêmicos como parte da disciplina **Padrões Web Low-code No-code**.
@@ -440,4 +307,3 @@ Este projeto foi desenvolvido para fins acadêmicos como parte da disciplina **P
 ---
 
 **⭐ Se este projeto te ajudou, deixe uma estrela no repositório!**
-# cafe-on-the-corner
