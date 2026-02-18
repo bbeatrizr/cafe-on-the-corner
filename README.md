@@ -307,4 +307,3 @@ Este projeto foi desenvolvido para fins acadêmicos como parte da disciplina **P
 ---
 
 **⭐ Se este projeto te ajudou, deixe uma estrela no repositório!**
-# cafe-on-the-corner
