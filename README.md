@@ -50,8 +50,7 @@ Site institucional para o **Café da Esquina**, uma padaria e café artesanal qu
 │       └── utils.js           # Funções utilitárias
 │
 ├── 📄 README.md               # Documentação principal (este arquivo)
-├── 📄 RELATORIO.md            # Relatório técnico completo (Parte Teórica)
-└── 📄 ROTEIRO-VIDEO.md        # Roteiro para vídeo pitch
+
 ```
 
 ---

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café da Esquina — padaria e café artesanal. Pães, doces e bebidas com ingredientes selecionados.">
+  <title>Café da Esquina ☕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Acessibilidade -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+  <div id="live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- =====================
+       HEADER
+  ===================== -->
+  <header>
+    <nav aria-label="Navegação principal">
+      <a href="#" class="nav-logo" aria-label="Café da Esquina — página inicial">☕ Café da Esquina</a>
+      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =====================
+       HERO
+  ===================== -->
+  <main id="conteudo-principal">
+    <section class="hero" aria-label="Apresentação do café">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Desde 2015 na Rua das Flores</p>
+        <h1>Pão fresco, café quente e muito carinho</h1>
+        <p>Padaria e café artesanal feito com ingredientes locais. Cada detalhe pensado para o seu dia começar bem.</p>
+        <div class="hero-ctas">
+          <a href="#cardapio" class="btn-primary">Ver Cardápio</a>
+          <a href="#contato" class="btn-outline" style="color:#fff; border-color:rgba(255,255,255,.5);">Fale Conosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         SOBRE
+    ===================== -->
+    <section id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container sobre-grid">
+        <div class="sobre-emoji reveal" aria-hidden="true">🥖</div>
+        <div class="sobre-texto">
+          <p class="section-label">Nossa história</p>
+          <h2 class="section-titulo" id="sobre-titulo">Da esquina para o seu coração</h2>
+          <p>Nascemos de um sonho simples: oferecer pão de verdade para o bairro. Hoje, quase dez anos depois, continuamos acordando às 4h da manhã para que você tenha o melhor café da manhã da cidade.</p>
+          <p>Usamos fermento natural, farinhas de origem controlada e frutas da feira local. Sem conservantes, sem pressa.</p>
+          <a href="#cardapio" class="btn-primary" style="margin-top:1.5rem; display:inline-block;">Explorar Cardápio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         CARDÁPIO
+    ===================== -->
+    <section id="cardapio" aria-labelledby="cardapio-titulo">
+      <div class="container">
+        <p class="section-label">O que temos hoje</p>
+        <h2 class="section-titulo" id="cardapio-titulo">Nosso Cardápio</h2>
+        <p class="section-sub">Produtos frescos assados diariamente. Clique em uma categoria para filtrar.</p>
+
+        <div class="filtros" id="filtros-cardapio" role="group" aria-label="Filtrar cardápio por categoria">
+          <button class="btn-primary" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="btn-outline" data-filtro="salgado" aria-pressed="false">🥖 Salgados</button>
+          <button class="btn-outline" data-filtro="doce" aria-pressed="false">🍩 Doces</button>
+          <button class="btn-outline" data-filtro="bebida" aria-pressed="false">☕ Bebidas</button>
+        </div>
+
+        <div class="produtos-grid" id="produtos-grid" aria-live="polite" aria-label="Lista de produtos"></div>
+      </div>
+    </section>
+
+    <!-- =====================
+         HORÁRIOS
+    ===================== -->
+    <section id="horarios" aria-labelledby="horarios-titulo">
+      <div class="container">
+        <p class="section-label">Quando nos encontrar</p>
+        <h2 class="section-titulo" id="horarios-titulo">Horários de Funcionamento</h2>
+
+        <div id="status-badge" role="status" aria-live="polite">
+          <span>⏳</span>
+          <span id="status-texto">Verificando horário...</span>
+        </div>
+
+        <div class="horarios-grid" aria-label="Horários por dia da semana"></div>
+      </div>
+    </section>
+
+    <!-- =====================
+         CONTATO
+    ===================== -->
+    <section id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <p class="section-label">Fale com a gente</p>
+        <h2 class="section-titulo" id="contato-titulo">Entre em Contato</h2>
+
+        <div class="contato-grid">
+          <!-- FORMULÁRIO -->
+          <div>
+            <form id="form-contato" novalidate aria-label="Formulário de contato">
+              <!-- Honeypot anti-spam -->
+              <div class="honeypot" aria-hidden="true">
+                <input type="text" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-group">
+                <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome" autocomplete="name"
+                  required aria-required="true" aria-describedby="nome-erro" aria-invalid="false">
+                <span class="campo-erro" id="nome-erro" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email"
+                  required aria-required="true" aria-describedby="email-erro" aria-invalid="false">
+                <span class="campo-erro" id="email-erro" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="telefone">Telefone (opcional)</label>
+                <input type="tel" id="telefone" name="telefone" autocomplete="tel"
+                  placeholder="(00) 00000-0000" aria-invalid="false">
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">Mensagem <span aria-hidden="true">*</span></label>
+                <textarea id="mensagem" name="mensagem" maxlength="1000"
+                  required aria-required="true" aria-describedby="mensagem-erro char-count" aria-invalid="false"></textarea>
+                <span class="campo-erro" id="mensagem-erro" role="alert"></span>
+                <p class="char-count" id="char-count" aria-live="polite">0 / 1000 caracteres</p>
+              </div>
+
+              <button type="submit" class="btn-primary" id="btn-submit" style="width:100%;">
+                Enviar Mensagem
+              </button>
+              <div class="form-feedback" id="form-feedback" role="alert" aria-live="assertive"></div>
+            </form>
+          </div>
+
+          <!-- INFO + MAPA -->
+          <div>
+            <div class="info-contato">
+              <div class="info-item reveal">
+                <div class="info-icon">📍</div>
+                <div>
+                  <h4>Endereço</h4>
+                  <p>Rua das Flores, 123 — Centro<br>Curitiba / PR — CEP 80000-000</p>
+                </div>
+              </div>
+              <div class="info-item reveal">
+                <div class="info-icon">📞</div>
+                <div>
+                  <h4>Telefone &amp; WhatsApp</h4>
+                  <p>(41) 3333-4444<br>(41) 99999-8888</p>
+                </div>
+              </div>
+              <div class="info-item reveal">
+                <div class="info-icon">✉️</div>
+                <div>
+                  <h4>E-mail</h4>
+                  <p>contato@cafedaesquina.com.br</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mapa-wrapper reveal" aria-label="Mapa de localização">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.8!2d-49.273!3d-25.430!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCentro%2C%20Curitiba%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                allowfullscreen loading="lazy"
+                title="Localização do Café da Esquina no mapa"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/5541999998888?text=Olá!%20Vim%20pelo%20site%20do%20Café%20da%20Esquina%20😊"
+     class="wpp-float" target="_blank" rel="noopener"
+     aria-label="Falar pelo WhatsApp">💬</a>
+
+  <!-- Voltar ao topo -->
+  <button id="back-top" aria-label="Voltar ao topo da página">↑</button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 <strong>Café da Esquina</strong> — Feito com ❤️ e muito ☕</p>
+    <p style="margin-top:.4rem; font-size:.78rem;">HTML5 · CSS3 · JS ES6+ · Airtable API · WCAG 2.1</p>
+  </footer>
+
+  <!-- JavaScript Modular -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
